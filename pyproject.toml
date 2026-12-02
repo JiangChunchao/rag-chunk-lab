@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rag-chunk-lab"
+version = "0.1.0"
+description = "Dependency-free text chunking strategies for RAG experiments, with offsets and coverage stats"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "JiangChunchao" }]
+keywords = ["rag", "chunking", "text-splitting", "llm", "retrieval"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Text Processing",
+]
+
+[project.scripts]
+rag-chunk-lab = "rag_chunk_lab.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/JiangChunchao/rag-chunk-lab"
+Issues = "https://github.com/JiangChunchao/rag-chunk-lab/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
